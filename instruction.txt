@@ -1,0 +1,10 @@
+To run commands:
+docker compose -f docker-compose.local.yml run --rm django python manage.py migrate
+
+
+To build:
+docker compose -f docker-compose.local.yml build
+
+
+To run:
+docker compose -f docker-compose.local.yml up

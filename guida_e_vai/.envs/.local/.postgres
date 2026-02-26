@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=guida_e_vai
+POSTGRES_USER=VTwFpGQKnURGrqdThuiqWGktLBVkiqvU
+POSTGRES_PASSWORD=GfhncBqfBikllTdHiJsbkMFHNKj26GGEUbevpHPZEBarr8FsHwjJ7w1zK8ZKD5ZH

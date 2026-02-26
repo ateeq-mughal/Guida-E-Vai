@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Data Entry Page</h1>
+  <p>For Entering Example and Vehicle Data.</p>
+
+  <h2>Example Form</h2>
+  <form method="post">
+    {% csrf_token %}
+    <input type="hidden" name="form_type" value="example">
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <br><br>
+    <input type="submit" value="Submit Example">
+  </form>
+
+  <br><br>
+
+  <h2>Vehicle Form</h2>
+  <form method="post">
+    {% csrf_token %}
+    <input type="hidden" name="form_type" value="vehicle">
+
+    <label for="name">Name:</label>
+    <input type="text" id="vehicle_name" name="name" required><br>
+
+    <label for="plate_number">Plate Number:</label>
+    <input type="text" id="plate_number" name="plate_number" required><br>
+
+    <br><br>
+    <input type="submit" value="Submit Vehicle">
+  </form>
+
+  <br><br><hr>
+
+  <h2>Example Data</h2>
+  <ul>
+    {% for example in example_data %}
+      <li>{{ example.name }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>Vehicle Data</h2>
+  <ul>
+    {% for vehicle in vehicle_data %}
+      <li>{{ vehicle.name }} {{ vehicle.plate_number }}</li>
+    {% endfor %}
+  </ul>
+
+{% endblock %}

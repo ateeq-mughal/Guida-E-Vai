@@ -1,0 +1,17 @@
+services:
+  docs:
+    image: guida_e_vai_local_docs
+    container_name: guida_e_vai_local_docs
+    build:
+      context: .
+      dockerfile: ./compose/local/docs/Dockerfile
+    env_file:
+      - ./.envs/.local/.django
+    volumes:
+      - /app/.venv
+      - ./docs:/docs:z
+      - ./config:/app/config:z
+      - ./guida_e_vai:/app/guida_e_vai:z
+    ports:
+      - '9000:9000'
+    command: /start-docs
